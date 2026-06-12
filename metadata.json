@@ -1,0 +1,6 @@
+{
+  "name": "Futuristic Portfolio",
+  "description": "High-end, award-winning personal portfolio website themed with Deep Space Black, Midnight Purple, Electric Violet, and interactive gradient glows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
